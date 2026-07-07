@@ -3,7 +3,9 @@
 ## Project Overview
 **MaterialFiles** - Material Design file manager for Android
 - **Repository:** `git@github.com:zerwiz/MaterialFiles.git`
-- **Location:** `/data/data/com.termux/files/home/MaterialFiles`
+- **Locations:**
+  - `/data/data/com.termux/files/home/MaterialFiles` (phone - Termux)
+  - `/home/zerwiz/CodeP/materialfiles` (desktop)
 - **Tech Stack:** Kotlin, Gradle, Android SDK, Material Design Components
 
 ---
